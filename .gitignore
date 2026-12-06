@@ -1,0 +1,15 @@
+# Vivado 산출물: 소스(.v .xdc .tcl)와 문서만 올린다
+*.xpr
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.lic
